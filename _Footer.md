@@ -1,5 +1,6 @@
 # 1.**USER STORIES – KHÁCH HÀNG**
 | Tiêu đề | Nội dung |
+|--------------|-------|
 | Thể loại | Là khách hàng tôi muốn nhanh chóng tìm kiếm game đúng thể loại yêu thích của mình |
 | Ngày phát hành | Là khác hàng tôi muôn biết được thời điểm ra mắt của game này là khi nào để có thể lên kế hoạch và ra quyết định thuê game này|
 | Nhà phát triển | Là khách hàng tôi muốn biết game này do công ty nào phát triển để tôi có thể đánh giá chất lượng của game |
