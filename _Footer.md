@@ -1,4 +1,4 @@
-# **BẢNG MÔ TẢ TÍNH NĂNG**
+
 | STT | Tên tính năng | Mô tả tính năng| User stories đáp ứng| Quyền truy cập | Tính năng con |
 |-----|---------------|----------------|---------------------|----------------|---------------|
 | 1 | Hiển thị danh sách Board game | Cho phép người dùng xem danh sách các board game có sẵn trong hệ thống. Tính năng này cung cấp một giao diện dễ sử dụng và thuận tiện để người dùng tìm hiểu về các board game và có thể lựa chọn các board game phù hợp để đặt thuê | US_1 US_3 | | Giao diện danh sách xem chi tiết |
