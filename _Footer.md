@@ -15,7 +15,11 @@
 | Trạng thái game | Là khách hàng tôi muốn biết là tựa game này vẫn còn hay là đã cho thuê hết số lượng hay chưa |
 |Thêm vào mục yêu thích | Là khách hàng tôi muốn có thể lưu những game mà tôi có hứng thú vào một mục yêu thích để một lúc nào đó tôi sẽ thuê được nó mà không phải đi tìm lại |
 |Lịch sử thuê game | Là khách hàng tôi muốn có thể xem lại những tựa game mà mình đã thuê tránh việc tôi thuê lại những game mà tôi đã chơi qua |
+| Chương trình giảm giá | Là khách hàng tôi muốn biết rằng với những người đã thuê nhiều game ở web này thì tôi có được hưởng ưu đãi gì hay không |
 ## 2.** USER STORIES - QUẢN LÍ**
+| Tiêu đề | Nội dung |
+|--------------|-------|
+| Quản lí hệ thống | Với tư cách là quản lí thì tôi muôn biết cách thức mà trang web này hoạt động và tôi có thể truy cập được các thông tin về web (ví dụ: số lượng game hiên tại, 
 
 
 
