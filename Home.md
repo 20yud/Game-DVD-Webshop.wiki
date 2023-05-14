@@ -2,8 +2,7 @@
 
 
 # **Game-DVD-Webshop Project**
-<html>
-<body>
+
 <!--StartFragment-->
 
 STT | Họ tên | MSSV | Email | Github
