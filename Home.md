@@ -13,8 +13,8 @@ STT | Họ tên | MSSV | Email | Github
 
 
 # Giảng viên
-## **Thầy:** Đinh Nguyễn Anh Dũng
+   Thầy: Đinh Nguyễn Anh Dũng
 
-## Email: [dungdna@uit.edu.vn](mailto:dungdna@uit.edu.vn)
+   Email: [dungdna@uit.edu.vn](mailto:dungdna@uit.edu.vn)
 
 
