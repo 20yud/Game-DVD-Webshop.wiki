@@ -8,7 +8,7 @@
 STT | Họ tên | MSSV | Email | Github
 -- | -- | -- | -- | --
 1 | Đỗ Quốc Duy | 21520768 | 21520768@gm.uit.edu.vn | [blackjavk20](https://github.com/blackjavk20)
-2 | Lê Hà Phan | 21521174 | 21521174@gm.uit.edu.vn | [nhimtjofc](https://github.com/nhimtjofc)
+2 | Lê Hà Phan | 21520387 | 21520387@gm.uit.edu.vn | [nhimtjofc](https://github.com/nhimtjofc)
 
 
 # Giảng viên
