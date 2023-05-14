@@ -1,5 +1,5 @@
 # **BẢNG MÔ TẢ TÍNH NĂNG**
 | STT | Tên tính năng | Mô tả tính năng| User stories đáp ứng| Quyền truy cập | Tính năng con |
 |-----|---------------|----------------|---------------------|----------------|---------------|
-| 1 | Hiển thị danh sách Board game | Cho phép người dùng xem danh sách các board game có sẵn trong hệ thống. Tính năng này cung cấp một giao diện dễ sử dụng và thuận tiện để người dùng tìm hiểu về các board game và có thể lựa chọn các board game phù hợp để đặt thuê | US_1 - US_3 | | Giao diện danh sách xem chi tiết |
-| 2 | Công cụ lọc và tìm kiếm Board game | Cho phép người dùng dễ dàng tìm kiếm và lọc danh sách các board game theo các tiêu chí khác nhau. Tính năng này giúp người dùng tìm được các game phù hợp với sở thích và yêu cầu cụ thể của họ | US_5 - US_8 | | Tìm kiếm theo tên, lọc theo thời gian chơi, lọc theo số người chơi, lọc theo giá, lọc theo độ tuổi |
+| 1 | Hiển thị danh sách Board game | Cho phép người dùng xem danh sách các board game có sẵn trong hệ thống. Tính năng này cung cấp một giao diện dễ sử dụng và thuận tiện để người dùng tìm hiểu về các board game và có thể lựa chọn các board game phù hợp để đặt thuê | US_1-US_3 | | Giao diện danh sách xem chi tiết |
+| 2 | Công cụ lọc và tìm kiếm Board game | Cho phép người dùng dễ dàng tìm kiếm và lọc danh sách các board game theo các tiêu chí khác nhau. Tính năng này giúp người dùng tìm được các game phù hợp với sở thích và yêu cầu cụ thể của họ | US_5-US_8 | | Tìm kiếm theo tên, lọc theo thời gian chơi, lọc theo số người chơi, lọc theo giá, lọc theo độ tuổi |
